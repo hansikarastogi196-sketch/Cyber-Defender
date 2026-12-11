@@ -1,0 +1,205 @@
+
+{
+    "cyber_quiz": [
+        {
+            "question": "What does HTTPS stand for?",
+            "options": [
+                "Hyper Text Transfer Protocol Secure",
+                "High Transfer Text Program System",
+                "Hyper Tool Transfer Protocol",
+                "Home Text Transfer Protocol"
+            ],
+            "answer": 0,
+            "explanation": "HTTPS uses encryption to help protect data exchanged between a browser and website."
+        },
+        {
+            "question": "Which of these is a strong password practice?",
+            "options": [
+                "Using your birth date",
+                "Using the same password everywhere",
+                "Using a long and unique password",
+                "Using your name"
+            ],
+            "answer": 2,
+            "explanation": "A long and unique password reduces the risk of account compromise."
+        },
+        {
+            "question": "What is phishing?",
+            "options": [
+                "A computer game",
+                "A fraudulent attempt to steal information",
+                "A programming language",
+                "A type of hardware"
+            ],
+            "answer": 1,
+            "explanation": "Phishing uses deceptive messages to trick people into sharing sensitive information."
+        },
+        {
+            "question": "What does MFA stand for?",
+            "options": [
+                "Multiple File Access",
+                "Multi-Factor Authentication",
+                "Main Firewall Application",
+                "Managed File Account"
+            ],
+            "answer": 1,
+            "explanation": "MFA adds additional verification beyond just a password."
+        },
+        {
+            "question": "What should you do with an unexpected suspicious link?",
+            "options": [
+                "Click immediately",
+                "Forward it to everyone",
+                "Avoid clicking and verify the sender",
+                "Enter your password"
+            ],
+            "answer": 2,
+            "explanation": "Verify unexpected messages through a trusted channel before taking action."
+        },
+        {
+            "question": "Which software helps protect a computer from malware?",
+            "options": [
+                "Antivirus software",
+                "Calculator",
+                "Text editor",
+                "Media player"
+            ],
+            "answer": 0,
+            "explanation": "Security software can help detect and block known malicious programs."
+        },
+        {
+            "question": "Why are software updates important?",
+            "options": [
+                "They only change wallpapers",
+                "They can fix security vulnerabilities",
+                "They delete all files",
+                "They disable security"
+            ],
+            "answer": 1,
+            "explanation": "Updates often include security patches and bug fixes."
+        },
+        {
+            "question": "What is a firewall?",
+            "options": [
+                "A photo editor",
+                "A network security system",
+                "A music application",
+                "A search engine"
+            ],
+            "answer": 1,
+            "explanation": "A firewall monitors and controls network traffic according to security rules."
+        },
+        {
+            "question": "What is malware?",
+            "options": [
+                "Malicious software",
+                "A secure password",
+                "A programming course",
+                "A hardware device"
+            ],
+            "answer": 0,
+            "explanation": "Malware is software designed to cause harm or perform unwanted actions."
+        },
+        {
+            "question": "What is the safest way to use public Wi-Fi?",
+            "options": [
+                "Share banking details freely",
+                "Disable every security feature",
+                "Avoid sensitive transactions on untrusted networks",
+                "Share your passwords"
+            ],
+            "answer": 2,
+            "explanation": "Untrusted public networks may expose your information. Use trusted networks and secure connections."
+        }
+    ],
+    "phishing_quiz": [
+        {
+            "message": "Fictional message: Your account needs urgent verification. You were not expecting this message. What should you do?",
+            "options": [
+                "Verify through the official website or app",
+                "Immediately share your password",
+                "Forward your OTP",
+                "Ignore all security warnings"
+            ],
+            "answer": 0,
+            "explanation": "Unexpected account warnings should be verified through the official website or app, not through a message link."
+        },
+        {
+            "message": "Fictional message: A sender you do not recognize offers a prize and asks for your personal details.",
+            "options": [
+                "Share all details",
+                "Treat it as suspicious and verify independently",
+                "Send your bank PIN",
+                "Share it with everyone"
+            ],
+            "answer": 1,
+            "explanation": "Unexpected prizes requesting personal information are a common warning sign."
+        },
+        {
+            "message": "Fictional message: A message pressures you to act immediately or your account will be closed.",
+            "options": [
+                "Panic and respond",
+                "Share your OTP",
+                "Pause and verify through an official channel",
+                "Send your password"
+            ],
+            "answer": 2,
+            "explanation": "Urgency and threats are commonly used to manipulate recipients."
+        },
+        {
+            "message": "Fictional message: An unexpected attachment arrives from an unknown sender.",
+            "options": [
+                "Open it immediately",
+                "Download and share it",
+                "Disable security software",
+                "Avoid opening and verify the sender"
+            ],
+            "answer": 3,
+            "explanation": "Unexpected attachments may contain harmful content. Verify the sender first."
+        },
+        {
+            "message": "Fictional message: A known friend asks for money from an unusual account and says it is urgent.",
+            "options": [
+                "Send money immediately",
+                "Verify with your friend through another trusted method",
+                "Share your banking PIN",
+                "Ignore your bank's security alerts"
+            ],
+            "answer": 1,
+            "explanation": "A familiar name does not guarantee that a message is genuine. Confirm unusual requests independently."
+        },
+        {
+            "message": "Fictional message: A website asks for your OTP to claim an unexpected reward.",
+            "options": [
+                "Enter the OTP",
+                "Share your password too",
+                "Do not share the OTP and verify the offer",
+                "Send your card PIN"
+            ],
+            "answer": 2,
+            "explanation": "Never disclose an OTP to an unsolicited reward website or message."
+        },
+        {
+            "message": "Fictional message: You receive an unexpected invoice from an unfamiliar sender.",
+            "options": [
+                "Open every attachment",
+                "Reply with personal details",
+                "Pay immediately",
+                "Verify the sender before opening attachments or paying"
+            ],
+            "answer": 3,
+            "explanation": "Unexpected invoices should be checked independently before payment or opening attachments."
+        },
+        {
+            "message": "Fictional message: A message asks you to confirm your password through an unfamiliar website.",
+            "options": [
+                "Avoid the website and visit the official service directly",
+                "Enter your password",
+                "Share your password with the sender",
+                "Disable two-factor authentication"
+            ],
+            "answer": 0,
+            "explanation": "Unfamiliar password-request pages can be credential theft attempts. Use the official service directly."
+        }
+    ]
+}
